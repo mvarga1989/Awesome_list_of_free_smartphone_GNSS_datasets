@@ -18,5 +18,10 @@
 - [Raw GNSS data, Xiaomi Mi 8, 10 minutes, 3 points, 40 days by Julian Tomaštik for static GNSS postioning in different scenarios (open sky, medium obstruction, forest)](https://data.mendeley.com/datasets/5prmtwgph3/1)
 - [Raw GNSS data from forest (four points) and open area (one point) by Julian Tomaštik](https://data.mendeley.com/datasets/knwttdwv5b/1)
 - [u-Blox F9P and Google Pixel 5 (repeated 20 minutes static measurements under variable conditions)](https://data.mendeley.com/datasets/83bvxzx3bj/2)
+- [Pixel 5 and Pixel 9 Pro XL raw GNSS data, 5 hours, 3 conditions (open, canopy, indoor) by Julián Tomaštík et al., 2025](https://data.mendeley.com/datasets/b6rnphwxnv/1)
+- [Smartphone GNSS and sensor data with RTK reference trajectory, Pixel 7 Pro and Pixel 9a, TU Wien, 2026](https://researchdata.tuwien.at/records/y6gxm-6mg51)
+- [454-device raw GNSS capture, Android smartphones from 15 manufacturers, 2026](https://zenodo.org/records/20092798)
+- [NavIC/GNSS Android raw measurements, OnePlus Nord 2T, 2024](https://data.mendeley.com/datasets/kybmdyrzb3/1)
+- [UrbanNav: GNSS raw data, IMU, LiDAR and camera in urban canyons (Hong Kong, Tokyo)](https://github.com/IPNL-POLYU/UrbanNavDataset)
 - [CONTEST dataset](https://github.com/3DOM-FBK/Collaborative_Navigation)
    - Collaborative pOsitioning and NavigaTion bEtween ground and uaS plaTforms
